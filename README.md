@@ -2,11 +2,15 @@
 
 Security Engineer specializing in offensive security, with a primary focus on Web Security and AI Security.
 
-## CVE Credits
-### 2026
+# CVE Credits
+## 2026
+### Safari(Webkit)
 - CVE-2026-64783
 - CVE-2026-64787
 - CVE-2026-84635
+
+### Spotlight
+- CVE-2026-65378
 
 ## BugBounty
 ### IssueHunt
