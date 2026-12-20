@@ -8,6 +8,7 @@ Security Engineer specializing in offensive security, with a primary focus on We
 - CVE-2026-64783
 - CVE-2026-64787
 - CVE-2026-84635
+- CVE-2026-145416
 
 ### Spotlight
 - CVE-2026-65378
